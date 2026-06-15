@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produk — O2 Garment | Seragam Kantor, Lapangan, Jaket &amp; Medis</title>
+<meta name="description" content="Katalog kategori produk O2 Garment: seragam kantor (PDH/PDL/Polo), seragam lapangan (wearpack, coverall, vest), jaket korporat, dan seragam medis (scrub, jas operasi).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.product-section{border-top:1px solid var(--ink);}
+.product-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+.product-row.reverse .product-media{order:2;}
+.product-media{
+  aspect-ratio:4/3;
+  background:var(--ink);
+  overflow:hidden;
+}
+.product-media img{width:100%;height:100%;object-fit:cover;opacity:.85;}
+.product-list{margin-top:28px;display:flex;flex-direction:column;gap:0;}
+.product-list-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 0;
+  border-top:1px solid var(--line-soft);
+  font-size:14px;
+}
+.product-list-item:last-child{border-bottom:1px solid var(--line-soft);}
+.product-list-item span:last-child{
+  font-family:var(--font-mono);
+  font-size:11px;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--rust);
+}
+@media (max-width:1024px){
+  .product-row,.product-row.reverse{grid-template-columns:1fr;}
+  .product-row.reverse .product-media{order:0;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo"><img src="logo.png" alt="O2 Garment — Textile &amp; Garment Industry"></a>
+    <nav>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="produk.html" class="active">Produk</a>
+        <a href="portfolio.html">Portofolio</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+      <a href="https://wa.me/62800000000" class="nav-cta">Konsultasi Gratis</a>
+      <button class="nav-burger" aria-label="Menu">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Produk</span></div>
+    <div class="eyebrow">Katalog kategori</div>
+    <h1>Satu vendor, semua<br>jenis seragam.</h1>
+    <p class="lead" style="margin-top:24px;">Setiap kategori dikerjakan dengan tim dan proses QC yang sama, sehingga kualitas tetap konsisten meski Anda memesan beberapa jenis produk sekaligus.</p>
+  </div>
+</section>
+
+<section class="product-section" id="kantor">
+  <div class="wrap">
+    <div class="product-row">
+      <div>
+        <div class="eyebrow">Kategori 01</div>
+        <h2>Seragam Kantor</h2>
+        <p class="lead">Kemeja PDH dan PDL, polo shirt, hingga seragam pelayanan — dijahit dengan pola standar ukuran Asia untuk kenyamanan pemakaian harian.</p>
+        <div class="product-list">
+          <div class="product-list-item"><span>Kemeja PDH Lengan Panjang &amp; Pendek</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Kemeja PDL Lengan Panjang &amp; Pendek</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Polo Shirt &amp; Polo Two-Tone</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Kaos Seragam &amp; Kaos Lapangan</span><span>Custom</span></div>
+        </div>
+      </div>
+      <div class="product-media ph" data-label="Kemeja seragam kantor PDH"></div>
+    </div>
+  </div>
+</section>
+
+<section class="product-section" id="lapangan">
+  <div class="wrap">
+    <div class="product-row reverse">
+      <div>
+        <div class="eyebrow">Kategori 02</div>
+        <h2>Seragam Lapangan &amp; Safety</h2>
+        <p class="lead">Wearpack, coverall, dan rompi hi-vis untuk kebutuhan operasional dan keselamatan kerja, dengan bordir logo dan elemen reflektor sesuai standar.</p>
+        <div class="product-list">
+          <div class="product-list-item"><span>Wearpack &amp; Coverall Hi-Vis</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Rompi Lapangan Safety</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Kaos &amp; Kemeja Lapangan</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Raincoat Safety</span><span>Custom</span></div>
+        </div>
+      </div>
+      <div class="product-media ph" data-label="Seragam lapangan dan wearpack safety"></div>
+    </div>
+  </div>
+</section>
+
+<section class="product-section" id="jaket">
+  <div class="wrap">
+    <div class="product-row">
+      <div>
+        <div class="eyebrow">Kategori 03</div>
+        <h2>Jaket &amp; Outer</h2>
+        <p class="lead">Jaket korporat untuk identitas perusahaan maupun kebutuhan acara — dari model formal hingga casual, dengan pilihan bahan sesuai iklim kerja.</p>
+        <div class="product-list">
+          <div class="product-list-item"><span>Jaket Bomber &amp; Varsity</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Jaket Hoodie</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Jaket Semi-formal</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Jaket Outdoor &amp; Windbreaker</span><span>Custom</span></div>
+        </div>
+      </div>
+      <div class="product-media ph" data-label="Jaket korporat custom"></div>
+    </div>
+  </div>
+</section>
+
+<section class="product-section" id="medis">
+  <div class="wrap">
+    <div class="product-row reverse">
+      <div>
+        <div class="eyebrow">Kategori 04</div>
+        <h2>Seragam Medis</h2>
+        <p class="lead">Baju scrub, jas operasi, dan baju pasien dengan bahan yang nyaman dan memenuhi kebutuhan operasional fasilitas kesehatan.</p>
+        <div class="product-list">
+          <div class="product-list-item"><span>Baju Scrub Anti Bakteri</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Jas Operasi</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Baju Pasien</span><span>Custom</span></div>
+          <div class="product-list-item"><span>Seragam Rumah Sakit</span><span>Custom</span></div>
+        </div>
+      </div>
+      <div class="product-media ph" data-label="Seragam medis dan scrub"></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Tidak menemukan yang Anda cari?</div>
+      <h2>Kami juga menerima permintaan produk custom di luar kategori ini.</h2>
+      <p>Ceritakan kebutuhan Anda dan tim kami akan membantu mencarikan solusi bahan dan modelnya.</p>
+    </div>
+    <a href="https://wa.me/62800000000" class="btn btn-solid btn-arrow">Diskusikan Kebutuhan</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="logo-foot">
+        <img src="logo.png" alt="O2 Garment">
+        <p>Konveksi seragam korporat, industri, dan medis berbasis di Surabaya. Melayani pengadaan untuk perusahaan swasta, BUMN, dan instansi pemerintah.</p>
+      </div>
+      <div>
+        <h4>Produk</h4>
+        <ul>
+          <li><a href="produk.html#kantor">Seragam Kantor</a></li>
+          <li><a href="produk.html#lapangan">Seragam Lapangan</a></li>
+          <li><a href="produk.html#jaket">Jaket &amp; Outer</a></li>
+          <li><a href="produk.html#medis">Seragam Medis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Perusahaan</h4>
+        <ul>
+          <li><a href="tentang.html">Tentang Kami</a></li>
+          <li><a href="portfolio.html">Portofolio</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hubungi Kami</h4>
+        <ul>
+          <li><a href="https://wa.me/62800000000">WhatsApp: +62 8XX-XXXX-XXXX</a></li>
+          <li><a href="mailto:info@o2garment.com">info@o2garment.com</a></li>
+          <li><a href="#">Jl. Medayu Utara, Medokan Ayu, Surabaya</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 O2 Garment</span>
+      <span class="footer-legal">O2 Garment adalah brand dari PT. Sakinah Langgeng Makmur &amp; CV Berkah Abadi</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

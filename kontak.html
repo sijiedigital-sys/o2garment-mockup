@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak — O2 Garment | Konsultasi Kebutuhan Seragam</title>
+<meta name="description" content="Hubungi O2 Garment untuk konsultasi gratis kebutuhan seragam korporat, lapangan, dan medis. Tim kami merespon dalam 24 jam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.contact-grid{
+  display:grid;
+  grid-template-columns:0.9fr 1.1fr;
+  gap:60px;
+}
+.contact-info-list{
+  display:flex;
+  flex-direction:column;
+  margin-top:32px;
+}
+.contact-info-item{
+  padding:24px 0;
+  border-top:1px solid var(--line-soft);
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.contact-info-item:last-child{border-bottom:1px solid var(--line-soft);}
+.contact-info-item .ci-label{
+  font-family:var(--font-mono);
+  font-size:11px;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--rust);
+}
+.contact-info-item .ci-value{font-size:16px;color:var(--ink);}
+.contact-info-item a.ci-value{transition:color .15s ease;}
+.contact-info-item a.ci-value:hover{color:var(--rust);}
+
+.form-card{
+  border:1px solid var(--ink);
+  padding:40px;
+  background:var(--white);
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+.form-group{display:flex;flex-direction:column;gap:8px;margin-bottom:16px;}
+.form-group label{
+  font-family:var(--font-mono);
+  font-size:11px;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--gray);
+}
+.form-group input,.form-group select,.form-group textarea{
+  border:1px solid var(--line-soft);
+  background:var(--paper);
+  padding:12px 14px;
+  font-family:var(--font-body);
+  font-size:14px;
+  color:var(--ink);
+}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{
+  outline:none;
+  border-color:var(--rust);
+}
+.checkbox-group{display:flex;flex-direction:column;gap:10px;margin-bottom:24px;}
+.checkbox-item{display:flex;align-items:center;gap:10px;font-size:14px;}
+.checkbox-item input{width:16px;height:16px;accent-color:var(--rust);}
+.form-submit{width:100%;justify-content:center;}
+
+@media (max-width:1024px){
+  .contact-grid{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo"><img src="logo.png" alt="O2 Garment — Textile &amp; Garment Industry"></a>
+    <nav>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="portfolio.html">Portofolio</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="kontak.html" class="active">Kontak</a>
+      </div>
+      <a href="https://wa.me/62800000000" class="nav-cta">Konsultasi Gratis</a>
+      <button class="nav-burger" aria-label="Menu">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Kontak</span></div>
+    <div class="eyebrow">Mari berdiskusi</div>
+    <h1>Konsultasikan kebutuhan<br>seragam Anda.</h1>
+    <p class="lead" style="margin-top:24px;">Isi form di samping atau hubungi kami langsung melalui WhatsApp. Tim kami akan merespon paling lambat dalam 24 jam kerja.</p>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow">Informasi kontak</div>
+      <h2>Hubungi kami langsung.</h2>
+      <div class="contact-info-list">
+        <div class="contact-info-item">
+          <span class="ci-label">WhatsApp</span>
+          <a class="ci-value" href="https://wa.me/62800000000">+62 8XX-XXXX-XXXX</a>
+        </div>
+        <div class="contact-info-item">
+          <span class="ci-label">Email</span>
+          <a class="ci-value" href="mailto:info@o2garment.com">info@o2garment.com</a>
+        </div>
+        <div class="contact-info-item">
+          <span class="ci-label">Workshop</span>
+          <span class="ci-value">Jl. Medayu Utara, Medokan Ayu, Surabaya, Jawa Timur</span>
+        </div>
+        <div class="contact-info-item">
+          <span class="ci-label">Jam operasional</span>
+          <span class="ci-value">Senin – Sabtu, 08.00 – 17.00 WIB</span>
+        </div>
+        <div class="contact-info-item">
+          <span class="ci-label">Media sosial</span>
+          <span class="ci-value">Instagram · Facebook · TikTok</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="eyebrow">Form konsultasi</div>
+      <h3 style="margin-bottom:24px; font-size:18px;">Ceritakan kebutuhan Anda</h3>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" placeholder="Nama lengkap">
+        </div>
+        <div class="form-group">
+          <label for="instansi">Instansi / Perusahaan</label>
+          <input type="text" id="instansi" placeholder="Nama instansi">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="nama@email.com">
+        </div>
+        <div class="form-group">
+          <label for="telepon">Nomor Telepon / WhatsApp</label>
+          <input type="tel" id="telepon" placeholder="08XX-XXXX-XXXX">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="jenis">Jenis Pakaian</label>
+          <select id="jenis">
+            <option>Seragam Kantor (Kemeja/Polo/Kaos)</option>
+            <option>Seragam Lapangan (Wearpack/Vest)</option>
+            <option>Jaket &amp; Outer</option>
+            <option>Seragam Medis</option>
+            <option>Lainnya / Custom</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="jumlah">Perkiraan Jumlah</label>
+          <select id="jumlah">
+            <option>Kurang dari 100 Pcs</option>
+            <option>100 – 500 Pcs</option>
+            <option>500 – 1.000 Pcs</option>
+            <option>Lebih dari 1.000 Pcs</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="pesan">Pesan / Detail Kebutuhan</label>
+        <textarea id="pesan" rows="4" placeholder="Ceritakan detail kebutuhan, timeline, atau referensi desain Anda"></textarea>
+      </div>
+
+      <div class="checkbox-group">
+        <label class="checkbox-item"><input type="checkbox"> Kirim informasi seputar produk &amp; promo via WhatsApp/Email</label>
+      </div>
+
+      <button class="btn btn-solid btn-arrow form-submit" type="button">Kirim Permintaan</button>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Lebih cepat via chat</div>
+      <h2>Lebih suka chat langsung? Klik tombol WhatsApp.</h2>
+      <p>Sampaikan kebutuhan Anda dan kami akan langsung membalas.</p>
+    </div>
+    <a href="https://wa.me/62800000000" class="btn btn-solid btn-arrow">Chat via WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="logo-foot">
+        <img src="logo.png" alt="O2 Garment">
+        <p>Konveksi seragam korporat, industri, dan medis berbasis di Surabaya. Melayani pengadaan untuk perusahaan swasta, BUMN, dan instansi pemerintah.</p>
+      </div>
+      <div>
+        <h4>Produk</h4>
+        <ul>
+          <li><a href="produk.html#kantor">Seragam Kantor</a></li>
+          <li><a href="produk.html#lapangan">Seragam Lapangan</a></li>
+          <li><a href="produk.html#jaket">Jaket &amp; Outer</a></li>
+          <li><a href="produk.html#medis">Seragam Medis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Perusahaan</h4>
+        <ul>
+          <li><a href="tentang.html">Tentang Kami</a></li>
+          <li><a href="portfolio.html">Portofolio</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hubungi Kami</h4>
+        <ul>
+          <li><a href="https://wa.me/62800000000">WhatsApp: +62 8XX-XXXX-XXXX</a></li>
+          <li><a href="mailto:info@o2garment.com">info@o2garment.com</a></li>
+          <li><a href="#">Jl. Medayu Utara, Medokan Ayu, Surabaya</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 O2 Garment</span>
+      <span class="footer-legal">O2 Garment adalah brand dari PT. Sakinah Langgeng Makmur &amp; CV Berkah Abadi</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
